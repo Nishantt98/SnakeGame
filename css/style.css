@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=New+Tegomin&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.body{
+    background: url("../img/snake_bg.jpg"); 
+    min-height: 100vh;
+    background-size: 110vw 100vh;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#scoreBox{
+    position: absolute;
+    top: 9px;
+    right: 200px;
+    font-size: 39px;
+    font-weight: bold;
+    font-family: 'New Tegomin', serif;
+}
+
+#hiscoreBox{
+    position: absolute;
+    top: 59px;
+    right: 140px;
+    font-size: 39px;
+    font-weight: bold;
+    font-family: 'New Tegomin', serif;
+}
+
+#board{
+    background: linear-gradient(rgb(119, 239, 246), rgb(15, 204, 237));
+    width: 90vmin;
+    height: 90vmin;
+    border: 14px solid rgb(55, 222, 17);
+    display: grid;
+    grid-template-rows: repeat(18, 1fr);
+    grid-template-columns: repeat(18, 1fr);
+    margin-left: -500px;
+    border-radius: 25px;
+}
+
+.head{
+    background-color: rgb(114, 33, 33);
+    border-radius: 20%;
+}
+
+.snake{
+    background-color:rgb(114, 33, 33);
+    border: .25vmin solid white;
+    border-radius: 20%;
+}
+
+.food{
+    background-color: greenyellow;
+    border: .25vmin solid black;
+    border-radius: 8px;
+}
